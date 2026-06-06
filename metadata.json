@@ -1,0 +1,6 @@
+{
+  "name": "mydoctor",
+  "description": "ระบบบริการแพทย์ออนไลน์ครบวงจรสำหรับเครือข่ายโรงพยาบาลเอกชน mydoctor ครบถ้วนทั้งระบบตรวจสอบประวัติ นัดหมายแผนก ค้นหาโรงพยาบาลใกล้เคียง สั่งยาออนไลน์ เช็คโภชนาการ บริการโฮมแคร์ และคุณหมอ AI ปรึกษาโรคเบื้องต้นที่มีระบบอ้างอิงข้อมูลทางการแพทย์",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
